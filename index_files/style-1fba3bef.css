@@ -1,0 +1,265 @@
+@font-face {
+    font-display: swap;
+    font-family: Scotia Bold;
+    src: url(Scotia_W_Bd-5037b298.woff) format("woff"), url(Scotia_W_Bd-ae0f0e39.woff2) format("woff2")
+}
+
+@font-face {
+    font-display: swap;
+    font-family: Scotia Bold Italic;
+    src: url(Scotia_W_BdIt-02eee988.woff) format("woff"), url(Scotia_W_BdIt-db926672.woff2) format("woff2")
+}
+
+@font-face {
+    font-display: swap;
+    font-family: Scotia Headline;
+    font-style: normal;
+    src: url(Scotia_W_Headline-259699b7.woff) format("woff"), url(Scotia_W_Headline-0299d849.woff2) format("woff2")
+}
+
+@font-face {
+    font-display: swap;
+    font-family: Scotia Italic;
+    font-style: normal;
+    src: url(Scotia_W_It-db108d90.woff) format("woff"), url(Scotia_W_It-c55c3798.woff2) format("woff2")
+}
+
+@font-face {
+    font-display: swap;
+    font-family: Scotia Legal;
+    font-style: normal;
+    src: url(Scotia_W_Legal-c01305f4.woff) format("woff"), url(Scotia_W_Legal-7c026453.woff2) format("woff2")
+}
+
+@font-face {
+    font-display: swap;
+    font-family: Scotia Light;
+    font-style: normal;
+    src: url(Scotia_W_Lt-238fb597.woff) format("woff"), url(Scotia_W_Lt-65b697d4.woff2) format("woff2")
+}
+
+@font-face {
+    font-display: swap;
+    font-family: Scotia Light Italic;
+    font-style: normal;
+    src: url(Scotia_W_LtIt-0b15271c.woff) format("woff"), url(Scotia_W_LtIt-3da8ca5a.woff2) format("woff2")
+}
+
+@font-face {
+    font-display: swap;
+    font-family: Scotia Regular;
+    font-style: normal;
+    src: url(Scotia_W_Rg-5f45b253.woff) format("woff"), url(Scotia_W_Rg-369dae9b.woff2) format("woff2")
+}
+
+a,
+abbr,
+acronym,
+address,
+applet,
+article,
+aside,
+audio,
+b,
+big,
+blockquote,
+body,
+canvas,
+caption,
+center,
+cite,
+code,
+dd,
+del,
+details,
+dfn,
+div,
+dl,
+dt,
+em,
+embed,
+fieldset,
+figcaption,
+figure,
+footer,
+form,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+header,
+hgroup,
+html,
+i,
+iframe,
+img,
+ins,
+kbd,
+label,
+legend,
+li,
+mark,
+menu,
+nav,
+object,
+ol,
+output,
+p,
+pre,
+q,
+ruby,
+s,
+samp,
+section,
+small,
+span,
+strike,
+strong,
+sub,
+summary,
+sup,
+table,
+tbody,
+td,
+tfoot,
+th,
+thead,
+time,
+tr,
+tt,
+u,
+ul,
+var,
+video {
+    border: 0;
+    font-family: inherit;
+    margin: 0;
+    padding: 0;
+    vertical-align: baseline
+}
+
+html {
+    box-sizing: border-box;
+    z-index: 1
+}
+
+*,
+:after,
+:before {
+    box-sizing: inherit
+}
+
+body,
+html {
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-font-smoothing: antialiased;
+    font-family: Scotia Regular, Arial, Helvetica, ‘sans-serif’;
+    font-size: 10px
+}
+
+input[type=password],
+input[type=search],
+input[type=text],
+textarea {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none
+}
+
+.padding--spacing-1 {
+    padding: .6rem
+}
+
+.padding--spacing-2 {
+    padding: 1.2rem
+}
+
+.padding--spacing-3 {
+    padding: 1.8rem
+}
+
+.padding--spacing-4 {
+    padding: 2.4rem
+}
+
+.padding--spacing-5 {
+    padding: 3rem
+}
+
+.padding--spacing-6 {
+    padding: 3.6rem
+}
+
+.padding--spacing-7 {
+    padding: 4.2rem
+}
+
+.padding--spacing-8 {
+    padding: 4.8rem
+}
+
+.padding--spacing-9 {
+    padding: 5.4rem
+}
+
+.padding--spacing-10 {
+    padding: 6rem
+}
+
+.padding--spacing-11 {
+    padding: 6.6rem
+}
+
+.padding--spacing-12 {
+    padding: 7.2rem
+}
+
+.margin--spacing-1 {
+    margin: .6rem
+}
+
+.margin--spacing-2 {
+    margin: 1.2rem
+}
+
+.margin--spacing-3 {
+    margin: 1.8rem
+}
+
+.margin--spacing-4 {
+    margin: 2.4rem
+}
+
+.margin--spacing-5 {
+    margin: 3rem
+}
+
+.margin--spacing-6 {
+    margin: 3.6rem
+}
+
+.margin--spacing-7 {
+    margin: 4.2rem
+}
+
+.margin--spacing-8 {
+    margin: 4.8rem
+}
+
+.margin--spacing-9 {
+    margin: 5.4rem
+}
+
+.margin--spacing-10 {
+    margin: 6rem
+}
+
+.margin--spacing-11 {
+    margin: 6.6rem
+}
+
+.margin--spacing-12 {
+    margin: 7.2rem
+}
